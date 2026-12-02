@@ -1,1 +1,1 @@
-A personal repository for my college notes.
+A personal repository for my personal notes between my devices.
