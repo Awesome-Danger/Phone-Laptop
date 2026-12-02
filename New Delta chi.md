@@ -1,2 +1,2 @@
 Milk
-Taco chai latte packets
+Tazo chai latte packets
