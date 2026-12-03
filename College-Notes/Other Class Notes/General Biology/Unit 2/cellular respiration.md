@@ -1,0 +1,12 @@
+---
+tags:
+  - biology
+  - genclass
+---
+- The process of converting glucose to ATP
+- Three steps
+	- Glycolysis
+	- Citric Acid cycle
+	- Electron Transport
+- Equation for respiration:
+- Glucose + Oxygen $\to$ Carbon dioxide + Water + Energy (ATP)

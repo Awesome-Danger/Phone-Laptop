@@ -1,0 +1,23 @@
+- Made up of chains of Amino Acids
+- The number and sequence of Amino acids determine the protein’s function
+- Therefore, **Amino Acids are the building blocks of proteins**
+- Functions of proteins:
+	- Structure (top function) (collagen)
+	- Enzymes (all are proteins)
+	- Hormones (can be proteins)
+	- Transport (can hook up to cell parts, and hook onto them)
+	- defense (skin is huge for defense; separated and held together by proteins)
+	- contraction (muscles, red blood cells $\to$ change shape to fit through small holes (capillaries))
+
+### Protein confirmations (shapes)
+- Confirmations of proteins
+- Primary
+	- **linear chain** of amino acids-polypeptide chain
+- Secondary
+	- **chain folds into a helix or pleated sheet**
+- Tertiary
+	- When the **coil or pleated sheet folds in on itself**
+- Quartenary
+	- When **two or more folded chains join together** to form a *globular protein*
+	- Proper shape and folding is important to the function of a protein
+	- Improperly folded proteins will be destroyed

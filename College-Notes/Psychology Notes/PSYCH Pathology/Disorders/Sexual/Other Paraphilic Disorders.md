@@ -1,0 +1,12 @@
+---
+tags:
+  - disorder
+  - pathology
+---
+- Other Specified Paraphilic Disorder 
+- Necrophilia (deceased)
+- Zoophilia (animals)
+- Telephone Scatologia (over-the-phone)
+- Urophilia (urine)
+- Coprophilia (feces)
+- Unspecified Paraphilic Disorder

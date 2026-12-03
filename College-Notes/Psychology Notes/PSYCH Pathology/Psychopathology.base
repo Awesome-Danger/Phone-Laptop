@@ -1,0 +1,6 @@
+filters:
+  and:
+    - file.inFolder("College-Notes/Psychology Notes/PSYCH Pathology")
+views:
+  - type: table
+    name: Table

@@ -1,0 +1,14 @@
+---
+tags:
+  - research
+---
+- does word order matter?
+	- yes, absolutely
+- anchoring
+	- where an early piece of info sets the tone and limits or influences all of you participant's subsequent answers
+- priming
+	- happens when someone is influenced by an idea that's been introduced before they answered a question. even easier to do by accident.
+- primacy and recency effect
+	- says the first and last items on a list receive the most attention from individuals
+	- the first item (primacy) is salient, because it falls at the beginning of an experience when the person is most alert and is learning and understanding the nature a the task
+	- the final item (recency) lingers in the memory, because it's the last thing the person sees after completing the survey.

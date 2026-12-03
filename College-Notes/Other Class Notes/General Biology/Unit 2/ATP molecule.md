@@ -1,0 +1,11 @@
+---
+tags:
+  - biology
+  - genclass
+---
+- Adenosine triphosphate
+	- Made up of an adenine molecule and three phosphate groups
+	- Considered the energy currency of the cell
+	- Energy is stored in the bonds between the phosphate groups
+- ATP $\to$ ADP +P + E
+- Goes from an endergonic reaction to an exergonic reaction

@@ -1,0 +1,13 @@
+---
+tags:
+  - Vygotsky
+  - Piaget
+  - devpsych
+---
+- emphasize children's natural inclination to learn through play rather than adult directions
+- encourage self-paced exploration and artistic expression
+- show the influence of and. 
+- e.g.
+	- Montessori schools
+	- Reggio Emilia
+	- Waldorf schools

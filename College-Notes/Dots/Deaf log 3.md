@@ -1,0 +1,5 @@
+
+
+### Building Deaf Ministries that work
+
+I find it sad to think that d/Deaf ministry would be discouraged from most churches because it's done that badly so often. I do agree that not everybody who wants to create a d/Deaf ministry should do it, because of a lack of understanding of culture, if not on your end, then from the other people in the church. d/Deaf people can't connect to a hearing church the same way they could to a proper d/Deaf church with d/Deaf members, preachers, teachers, elders, and so on. This has brought me to a much better understanding of why mere interpretation isn't fit for a proper d/Deaf ministry. As for the 10 Deaf commandments, I just want to say that I have broken number 2 *very* frequently, as well as many of us students... I don't know what it is, but maintaining eye contact and being able to think is very difficult to do at the same time, and feels a little like torture. I also notice that a lot of these commandments are common frustrations of Deaf people from hearing people.

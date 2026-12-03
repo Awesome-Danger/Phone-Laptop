@@ -1,0 +1,11 @@
+---
+tags:
+  - biology
+  - genclass
+---
+- Means to add a phosphate to a substance
+- Two types
+	- Substrate
+	- Oxidative
+- Substrate uses a substance such as an enzyme to phosphorylate
+- Oxidative uses oxygen to phosphorylate

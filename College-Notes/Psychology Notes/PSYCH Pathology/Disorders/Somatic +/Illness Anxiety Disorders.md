@@ -1,0 +1,14 @@
+---
+tags:
+  - disorder
+  - pathology
+---
+- Illness Anxiety Disorder, along with [[Somatic Symptom Disorder]], characterizes individuals who would have previously been diagnosed with “hypochondriasis.”
+- It is similar to Somatic Symptom Disorder in its emphasis on a preoccupation with illness; however, it differs in that somatic symptoms are not present (or are mild) in Illness Anxiety Disorder.
+- Individuals with Illness Anxiety Disorder display excessive health-related behaviors (e.g., body checks, doctors appointments) or maladaptive avoidant behaviors (e.g., avoids doctors appointments).
+- Preoccupation with acquiring an illness must be present for 6 months.
+- The preoccupation should not be better explained by another mental health disorder (e.g., GAD, Body dysmorphic disorder, OCD).
+- However, it can commonly co-occur with other mental disorders (e.g., [[Obsessive Compulsive Disorder|OCD]], [[Generalized Anxiety Disorder (GAD)|GAD]], [[Major Depressive Disorder|depression]]).
+- This diagnosis can be specified as either care-seeking or care-avoiding.
+- For individuals with this diagnosis, *anxiety related to illness may become a core part of their identity*. Their preoccupation with illness may take up an excessive amount of their time and energy in such a way that *interferes with daily functioning*.
+- [[Generalized Anxiety Disorder (GAD)]] or [[Somatic Symptom and Related Disorders]]?

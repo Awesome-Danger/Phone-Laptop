@@ -1,0 +1,12 @@
+---
+tags:
+  - research
+---
+- (AKA online opt-in polls)
+	- not everybody has an equal opportunity to be part of the sample
+		- haphazard sampling
+			- convenience sampling
+				- *"take-them-where-you-can-get-them" method*
+			- it's fine, but not great. doesn't give equal opportunity to everyone
+		- Quota sampling
+			- sample reflects the numerical composition of various subgroups in the population.

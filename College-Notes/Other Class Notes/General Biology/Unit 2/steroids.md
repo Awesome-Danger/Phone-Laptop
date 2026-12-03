@@ -1,0 +1,6 @@
+- 4 ring structure
+- Insoluble in water (reason why they are considered a lipid)
+- Cholesterol is main example
+	- Important part of our cell membranes
+	- Helps maintain the structure of the membrane when conditions are difficult
+- Can be precursor to hormones and vitamins (E and K)
