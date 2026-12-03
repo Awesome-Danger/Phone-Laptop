@@ -1,6 +1,0 @@
-- Made up of a glycerol, 2 fatty acid chains and a phosphate molecule.
-- Similar to triglyceride except a phosphate group takes the place of one of the fatty acid chains
-- Main component of our cell membranes
-- Has a hydrophilic head (water loving) and a hydrophobic (water fearing) tail
-- Form membrane by orienting the fatty acids to the middle and the phosphate head to the outside where the water would be
-- Double layer in our membranes

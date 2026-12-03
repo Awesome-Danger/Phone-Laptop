@@ -1,6 +1,0 @@
-- Movement of substances down a concentration gradient
-- Does not require cellular energy
-- 3 Types:
-	- [[diffusion]]
-	- [[facilitated diffusion]]
-	- [[osmosis]]

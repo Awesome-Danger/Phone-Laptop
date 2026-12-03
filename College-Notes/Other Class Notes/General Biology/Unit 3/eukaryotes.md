@@ -1,5 +1,0 @@
-- Found in all cells in domain eukarya
-- Means “true [[Nucleus]]”
-- Contains a membrane bound nucleus
-- Contains other membrane bound [[organelles]]
-- 10 to 100 times larger than [[prokaryotes]]

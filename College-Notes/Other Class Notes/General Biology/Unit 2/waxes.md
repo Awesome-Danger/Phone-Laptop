@@ -1,4 +1,0 @@
-- Similar to oils but thicker
-- Examples:
-	- Honey from bees
-	- Cuticles on plants
