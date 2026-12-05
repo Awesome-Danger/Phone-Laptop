@@ -5,7 +5,7 @@ tags:
 ## next thing
 
 Old man finished telling his story about Sharruth, Corruption, and has mentioned the Creed, and function of the eye of truth.
-The old man is named Brom IV. He knows
+The old man is named Brom IV. He knows that the Rimekin and Flamekin were both wiped out by a particularly bad Corruption echo, which 
 Corrupted sword: when weilding the sword that 
 
 
