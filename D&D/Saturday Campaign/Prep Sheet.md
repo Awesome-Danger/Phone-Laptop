@@ -4,7 +4,9 @@ tags:
 ---
 ## next thing
 
-Old man finished telling his story about Sharruth, and has mentioned the Creed.
+Old man finished telling his story about Sharruth, Corruption, and has mentioned the Creed, and function of the eye of truth.
+
+Corrupted sword: when weilding the sword that 
 
 
 
