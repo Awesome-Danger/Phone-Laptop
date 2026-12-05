@@ -4,7 +4,7 @@ tags:
 ---
 ## next thing
 
-Old man finished telling his story about Sharruth.
+Old man finished telling his story about Sharruth, and has mentioned the Creed.
 
 
 
