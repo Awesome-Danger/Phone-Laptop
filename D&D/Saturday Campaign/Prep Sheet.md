@@ -2,8 +2,9 @@
 tags:
   - D&D
 ---
+## next thing
 
-[Sharruth](https://forgottenrealms.fandom.com/wiki/Stormwreck_Isle) = BBEG?
+Old man finished telling his story about Sharruth.
 
 
 
@@ -26,3 +27,5 @@ exorcism - 15Gp
 [[Important Character Details to Keep track of]]
 [[prep to do]]
 
+# big things
+[Sharruth](https://forgottenrealms.fandom.com/wiki/Stormwreck_Isle) = BBEG?
