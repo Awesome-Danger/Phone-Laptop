@@ -7,8 +7,7 @@ tags:
 Old man finished telling his story about Sharruth, Corruption, and has mentioned the Creed, and function of the eye of truth.
 The old man is named Brom IV. He knows that the Rimekin and Flamekin were both wiped out by what he suspects is the Philosopher's stone: the remains of Sharruth.
 
-Corrupted sword: to be able to unsheathe the sword, you must be attuned to it.
-To attune to the sword, 
+Corrupted sword: 
 
 
 
