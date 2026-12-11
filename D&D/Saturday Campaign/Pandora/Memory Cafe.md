@@ -17,3 +17,5 @@ Bottom of the Barrel
 - 
 Rock bottom
 - 
+Blackout Stout
+- a wooden mug of the strongest alcohol. Too bad you won't be conscious to experience it. It seems to only go down in one big swig.
