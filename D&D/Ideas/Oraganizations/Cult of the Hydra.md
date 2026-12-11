@@ -1,0 +1,1 @@
+A cult of worshippers that want to rule and control with the cult-mentality of "cut off one head, and two more will grow in its place. "
