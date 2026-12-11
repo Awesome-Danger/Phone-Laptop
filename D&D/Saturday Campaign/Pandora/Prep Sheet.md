@@ -10,6 +10,9 @@ The old man is named Brom IV. He knows that the Rimekin and Flamekin were both w
 Corrupted sword: 
 
 
+## memory café
+Cafe with various drinks of different affects.
+
 
 ### Job Board
 missing child - 10Gp (Draconis)
