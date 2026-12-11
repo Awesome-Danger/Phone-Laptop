@@ -1,1 +1,9 @@
-Coffee shop where one can buy various v drinks with different effects
+---
+aliases:
+  - Momento Cafe
+---
+Coffee shop where one can buy various drinks with different effects.
+
+Baristas:
+- Mori (male human)
+- 
