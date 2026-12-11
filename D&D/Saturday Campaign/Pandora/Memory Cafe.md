@@ -14,9 +14,9 @@ Shot-in-the-dark
 Bottom of the Bottle
 - drown your sorrows. Forget your saddest memory
 Bottom of the Barrel
-- 
+- relive your 
 Rock bottom
-- 
+- relive your saddest memory
 Blackout Stout
 - a wooden mug of the strongest alcohol. Too bad you won't be conscious to experience it. It seems to only go down in one big swig.
 The Dreadnought Cider
