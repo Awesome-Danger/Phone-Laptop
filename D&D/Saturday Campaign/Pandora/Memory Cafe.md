@@ -20,4 +20,4 @@ Rock bottom
 Blackout Stout
 - a wooden mug of the strongest alcohol. Too bad you won't be conscious to experience it. It seems to only go down in one big swig.
 The Dreadnought Cider
-- one pint down, you'll be swingin' in the gale. By five pints, you'll be shakin' in your shoes.
+- one pint down, you'll be swingin' in the gale. Five pints bully, you'll be shakin' in your shoes.
