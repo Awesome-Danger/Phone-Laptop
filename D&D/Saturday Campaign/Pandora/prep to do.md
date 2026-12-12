@@ -2,14 +2,9 @@
 tags:
   - D&D
 ---
-maps
-- [ ] new world map
-- [ ] Map for [[Affirmadia]]
-
 
 story
-- [x] what comes next?
-- [ ] Bjorn story
+- [ ] what comes next?
 
 
 items (plot)
@@ -18,19 +13,19 @@ items (plot)
 
 
 Characters and NPCs
-- [ ] brad the midget revenge?
+- [ ] brad the midget
+- [ ] Bjorn appearance?
 
 
 easter eggs
 - [ ] time traveler reference?
-- [ ] Draconis easter egg
+- [x] Draconis easter egg
 
 
 stat blocks
-- [ ] BBEG (Hellion?)
+- [ ] BBEG
 - [ ] [[Lost Souls]]
-- [ ] [[Affirmadia]] characters/npcs
-- [ ] "dead character" sheet
+- [x] "dead character" sheet
 - [ ] brad the midget
 - [ ] echoes of corruption
 

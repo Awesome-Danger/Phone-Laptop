@@ -14,15 +14,14 @@ Corrupted sword:
 Cafe with various drinks of different affects.
 
 
-### Job Board
+## Job Board
 missing child - 10Gp (Draconis)
 - went with kobolds to another city
 missing wife - 13Gp 
 - man named Recardo
 - "I woke up and she was gone without a trace"
 - wife named Beatrice
-*orb sees aura coming from *
-w
+*eye of truth sees aura coming from a...*
 lost item - 8 Sp
 - old man, lost his glass eye, but wants a different one.
 exorcism - 15Gp
@@ -32,6 +31,3 @@ exorcism - 15Gp
 ---
 [[Important Character Details to Keep track of]]
 [[prep to do]]
-
-# big things
-[Sharruth](https://forgottenrealms.fandom.com/wiki/Stormwreck_Isle) = BBEG?
