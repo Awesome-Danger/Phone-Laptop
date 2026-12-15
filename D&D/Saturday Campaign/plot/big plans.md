@@ -1,8 +1,13 @@
 Sharruth is the BBEG. He is currently in a crystallised form, having been sealed away by Ranii, who sacrificed almost his entire race at the time to fuel the spell to seal him away, leaving Ranii and his servant Brom alive to guard over him underneath the sea bed.
 More humans, and other races were created since then, but Ranii, having known there would be people after him, turned himself into a crystal as well, allowing him to live forever to protect Sharruth's remains. His servant took Ranii's gem form, and seated him into an indestructible ring that can mold to any size finger using old forgotten magic. Brom kept Ranii with him everywhere he went for almost the rest of his life, Ranii's ancient power greatly lengthening his lifespan. After 400 years, more humans came to being, and Brom married a human woman named Bonny, and had a son whom he named Brom. 
 Just before Brom Sr. died, he entrusted his son with Ranii, who had begun to retreat into himself. To make sure that Brom Jr. never lost the ring (or any other descendants/keepers), he enchanted the ring to be irremovable, giving the ability to Ranii, who can choose to be allowed to be removed with a word. Ranii can give the word to his keeper, change it, and use it himself. Despite being withdrawn into himself most of the time, he is always aware when the word is used, and when there is a new keeper. He has a capacity to telepathically detect any creatures within 300ft, and communicate with them within a range of 100ft with the normal limitations for materials.
-Brom I kept Ranii at 58, married Bonny at 458, fathered Brom II at 460, and died of old age at 512, giving his son Ranii the same year. Brom II received Ranii at 52, married Opal at 211, fathered Brom III at 215, and died at 278, giving Brom III Ranii at 273. Brom III received Ranii at 58, married an Elven woman named Elfaen who was the twin of Alyfaen at age 34, and fathered Brom IV and Opal at 36 and 38, and gave Brom IV Ranii at 88. and died at 124. Brom IV received Ranii at 54, and fathered none. Brom IV was 90 when his father died, having had Ranii for 36 years. 
-When she was 30, Opal married an Elf named Barmorn; and at 32, gave birth to male twins: Dorhorn and Falhorn. Brom IV was 34 when the twins were born, and his Father was 70 years old.
 
-Brom II = 63 - 278
-Brom III = 
+Brom I kept Ranii at 58, married Bonny at 458, fathered Brom II at 460, and died of old age at 512, giving his son Ranii the same year. Brom II received Ranii at 52, married Opal at 211, fathered Brom III at 215, and died at 278, giving Brom III Ranii at 273. Brom III received Ranii at 58, married an Elven woman named Elfaen who was the twin of Alyfaen at age 34, and fathered Brom IV and Opal at 36 and 38, and gave Brom IV Ranii at 88. and died at 124. Brom IV received Ranii at 54, and fathered none. Brom IV was 90 when his father died, having had Ranii for 36 years. 
+When she was 30, Opal married an Elf named Barmorn; and at 32, gave birth to male twins: Dorhorn and Falhorn. Brom IV was 34 when the twins were born, and his Father was 70 years old. When Opal's twins turned 20, Brom IV received Ranii, and at 90 years old, Brom IV had Ranii for 36 years when his father died; Opal was 88, and her twins were 56 years old.
+
+512 + ...
+Brom II = 52
+Brom III = 63
+Brom IV - 90
+
+From the birth of Brom I to the death of Brom III, 709 years had taken place.
