@@ -5,9 +5,10 @@ Just before Brom Sr. died, he entrusted his son with Ranii, who had begun to ret
 Brom I kept Ranii at 58, married Bonny at 458, fathered Brom II at 460, and died of old age at 512, giving his son Ranii the same year. Brom II received Ranii at 52, married Opal at 211, fathered Brom III at 215, and died at 278, giving Brom III Ranii at 273. Brom III received Ranii at 58, married an Elven woman named Elfaen who was the twin of Alyfaen at age 34, and fathered Brom IV and Opal at 36 and 38, and gave Brom IV Ranii at 88. and died at 124. Brom IV received Ranii at 54, and fathered none. Brom IV was 90 when his father died, having had Ranii for 36 years. 
 When she was 30, Opal married an Elf named Barmorn; and at 32, gave birth to male twins: Dorhorn and Falhorn. Brom IV was 34 when the twins were born, and his Father was 70 years old. When Opal's twins turned 20, Brom IV received Ranii, and at 90 years old, Brom IV had Ranii for 36 years when his father died; Opal was 88, and her twins were 56 years old.
 
+
 512 + ...
 Brom II = 52
 Brom III = 63
 Brom IV - 90
 
-From the birth of Brom I to the death of Brom III, 709 years had taken place.
+From the birth of Brom I to the death of Brom III, 709 years had taken place; and since Sharruth was sealed, 651 years had taken place... Brom IV had fought with the [[Creed of Belgabad]] for 33 years when Sharruth had started to awaken. After 3 years fighting off the [[Echoes of Corruption]], Sharruth had come back. Their efforts weren't enough. To have enough energy to seal Sharruth away for a while longer to buy some time, Ranii had demanded the blood of the entire human race. Not allowing this, Brom vigorously disagreed, demanding there be another option. Brom gathered an army of various races to sail to Stormwreck Isle, where many of them died on the way because of the sea stacks, and difficult waters. 
