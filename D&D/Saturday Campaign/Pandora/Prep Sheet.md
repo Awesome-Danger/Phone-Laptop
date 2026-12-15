@@ -5,10 +5,10 @@ tags:
 ## next thing
 
 Old man finished telling his story about Sharruth, Corruption, and has mentioned the Creed, and function of the eye of truth.
-The old man is named Brom IV. He knows that the Rimekin and Flamekin were both wiped out by what he suspects is the Philosopher's stone: the remains of Sharruth. This would've been done 
+The old man is named Brom IV. He knows that the Rimekin and Flamekin were both wiped out because of his actions to seal away Sharruth again.
 
-Corrupted sword: 
-
+*discover how Sharruth was freed the first time, and prevent it from happening again.*
+- *the creed of belgabad might have a lead. but they're the ones that find **you**, but you could try to find a member...*
 
 
 ## Job Board
