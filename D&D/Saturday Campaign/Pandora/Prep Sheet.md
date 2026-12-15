@@ -30,3 +30,4 @@ exorcism - 15Gp
 [[prep to do]]
 [[Memory Cafe]]
 [[big plans]]
+[[eye of truth]]
