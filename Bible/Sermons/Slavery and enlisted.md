@@ -5,3 +5,4 @@
 - slavery (Bible) $\to$ uncomfortable?
 
 Rom 6:16; 8:12-15
+Gal 4:7
