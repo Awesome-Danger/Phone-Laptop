@@ -1,3 +1,7 @@
 *after sermon, sing Soldiers of Christ Arise*
 
 "Today's topic... slavery."
+- Slavery (general) $\to$ people don't like
+- slavery (Bible) $\to$ uncomfortable?
+
+
