@@ -4,4 +4,4 @@
 - Slavery (general) $\to$ people don't like
 - slavery (Bible) $\to$ uncomfortable?
 
-Rom 6:16
+Rom 6:16; 8:12-15
