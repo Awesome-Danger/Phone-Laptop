@@ -3,7 +3,8 @@
 - `mount /dev/nvme0n1p3 /mnt`
 - `mount /dev/nvme0n1p1 /mnt/boot`
 	- OR
-	- `mount /dev/sdb
+	- `mount /dev/sdb1 /mnt`
+	- `mount /dev/sdb3
 - `arch-chroot /mnt`
 - `pacman -S linux linux-firmware linux-headers`
 - `grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB --removable`
