@@ -3,6 +3,7 @@
 Then mount root, boot, then swap.
 - `mount /dev/nvme0n1p3 /mnt`
 - `mount /dev/nvme0n1p1 /mnt/boot`
+- `swapon /
 	- OR
 	- `mount /dev/sdb2 /mnt`
 	- `mount` (`--mkdir` if `/boot` isn't there) `/dev/sdb1 /mnt/boot`
