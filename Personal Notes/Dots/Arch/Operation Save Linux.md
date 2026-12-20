@@ -1,6 +1,6 @@
 - Boot USB → connect wifi via iwctl
 	- `station wlan0 scan && station wlan0 connect HU-Student`
-Then mount root, boot, then swap.
+Then mount root, boot, then swap (`lsblk`).
 **Bjorn:**
 - `mount /dev/nvme0n1p3 /mnt`
 - `mount /dev/nvme0n1p1 /mnt/boot`
