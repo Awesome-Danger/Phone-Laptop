@@ -15,6 +15,8 @@ items (plot)
 Characters and NPCs
 - [ ] brad the midget
 - [ ] Bjorn appearance?
+- [ ] fey encounter
+- [ ] Bahamut encounter
 
 
 easter eggs
