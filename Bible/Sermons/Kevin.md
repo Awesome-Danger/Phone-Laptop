@@ -6,4 +6,4 @@ Who are we to say we know anything?
 We both will enter this discussion with careful, but **open** hearts and minds, and will walk out of it still unified in Christ."
 
 Romans 14 $\to$ application beyond face value
-
+All Catholics condemned? Grace? Do you think everything in your practice and beliefs is perfect? They proclaim Jesus as their Lord and savior, and love him (devout). How do we do? Can we blame them?
